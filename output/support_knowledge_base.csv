@@ -1,0 +1,6 @@
+title,content,category
+Dashboard Data Issues,"If dashboard data is missing or incorrect, check the data source connection, refresh the dashboard, and verify the date filters. If the problem continues, escalate it to the engineering team.",dashboards
+Payment and Billing Issues,"If a payment is deducted but the account is not activated, verify the payment status and transaction ID. Do not ask the customer to pay again until the transaction is checked. Escalate unresolved payment issues to the billing team.",billing
+API Integration Problems,"If an API integration fails, verify the API key, endpoint URL, permissions, and connection status. Check the error logs. Escalate persistent technical errors to engineering.",connectors
+Account Access Problems,"If a user cannot access an account, verify their account status and permissions. Check whether the correct login credentials and workspace are being used.",users_workspace
+Subscription Cancellation,"For subscription cancellation requests, verify the customer's subscription plan and renewal status. Explain the cancellation process and refer refund questions to the billing team.",billing

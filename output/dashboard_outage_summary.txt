@@ -1,0 +1,10 @@
+
+Dashboard Outage Incident Summary
+
+Total related tickets: 500
+Most common ticket type: bug
+Most common customer sentiment: frustrated
+Critical tickets: 241
+
+Customers are reporting missing or incorrect dashboard data.
+Many customers are frustrated or angry, and the issue requires urgent technical investigation.

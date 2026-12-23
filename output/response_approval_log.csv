@@ -1,0 +1,27 @@
+customer_message,retrieved_article,draft_response,approval_status,article,decision,date
+My payment was deducted but my account is still not activated,Payment and Billing Issues,"
+Hello,
+
+Thank you for contacting support.
+
+We understand your concern regarding your payment and account activation.
+
+If a payment is deducted but the account is not activated, verify the payment status and transaction ID. Do not ask the customer to pay again until the transaction is checked. Escalate unresolved payment issues to the billing team.
+
+Our support team will review your issue and assist you further.
+
+Regards,
+Customer Support Team
+",Approved,,,
+my payment is stuck,,"Hello,
+
+Thank you for contacting our support team.
+
+Based on our support guide for Payment and Billing Issues:
+
+If a payment is deducted but the account is not activated, verify the payment status and transaction ID. Do not ask the customer to pay again until the transaction is checked. Escalate unresolved payment issues to the billing team.
+
+Please let us know if you need further assistance.
+
+Regards,
+Customer Support Team",,Payment and Billing Issues,Approved,2026-12-23 12:13:23
